@@ -2,6 +2,7 @@
   'use strict';
   const translations = {
     en: {
+      news_trajectory_hrl: 'Our work on <a href="https://doi.org/10.1109/iros61738.2026.11777198" target="_blank" rel="noopener">trajectory-enhanced hierarchical reinforcement learning for long-range mapless navigation</a> is published at <strong>IROS 2026</strong>.',
       nav_about: 'Biography', nav_news: 'Latest news', about_heading: 'Biography', news_heading: 'Latest news',
       news_rspreg: '<a href="https://neurips.cc/virtual/2026/poster/152998" target="_blank" rel="noopener">RSPReg</a>, our work on reliability-aware point cloud registration, has been accepted at <strong>NeurIPS 2026</strong>.',
       news_dense: '<a href="https://doi.org/10.1109/tits.2026.3687921" target="_blank" rel="noopener">Dense-Seg</a>, a ground segmentation method for dense point clouds, is published in <strong>IEEE Transactions on Intelligent Transportation Systems</strong>.',
@@ -66,12 +67,13 @@
       research_rl: 'Robot learning', research_rl_desc: "Reinforcement learning for motion planning, and vision-language-action models for embodied navigation.",
       publications_heading: 'Publications', publications_intro: "Journal and conference papers, with accepted work and preprints clearly labelled.", selected: 'Selected', all_listed: 'All listed',
       search_label: 'Search titles, authors or venues', search_placeholder: 'Search publications…', topic_all: 'All topics', category_3d: '3D perception', category_vision: 'Computer vision', category_rl: 'Robot learning',
-      citations: 'Citations', metrics_date: 'All-time metrics · as of October 6, 2026', preprint: 'Preprint', paper_link: 'Paper', download_citation: 'Download citation', no_results: 'No matching publications. Try another keyword or topic.', download_all: 'Download listed citations',
+      citations: 'Citations', metrics_date: 'All-time metrics · as of December 1, 2026', preprint: 'Preprint', paper_link: 'Paper', download_citation: 'Download citation', no_results: 'No matching publications. Try another keyword or topic.', download_all: 'Download listed citations',
       illustration_note: 'Thumbnails illustrate research topics; they are not experimental results.', experience_heading: "Experience & education", postdoc: 'Postdoctoral Researcher', postdoc_org: 'Tsinghua Shenzhen International Graduate School, Tsinghua University',
       current: 'Current', research_associate: 'Research Associate', associate_org: 'Great Bay University', concurrent: 'Concurrent with postdoc', cv_request: 'Request a full CV by email', contact_eyebrow: 'LET’S CONNECT', contact_heading: 'Contact',
-      contact_text: 'For research discussions and academic collaboration, please get in touch.', updated: 'Updated November 2026', back_top: 'Back to top ↑'
+      contact_text: 'For research discussions and academic collaboration, please get in touch.', updated: 'Updated December 2026', back_top: 'Back to top ↑'
     },
     zh: {
+      news_trajectory_hrl: '面向长距离无地图导航的<a href="https://doi.org/10.1109/iros61738.2026.11777198" target="_blank" rel="noopener">轨迹增强分层强化学习工作</a>发表于 <strong>IROS 2026</strong>。',
       nav_about: '个人简介', nav_news: '近期动态', about_heading: '个人简介', news_heading: '近期动态',
       news_rspreg: '可靠性感知点云配准工作 <a href="https://neurips.cc/virtual/2026/poster/152998" target="_blank" rel="noopener">RSPReg</a> 已被 <strong>NeurIPS 2026</strong> 录用。',
       news_dense: '密集点云地面分割工作 <a href="https://doi.org/10.1109/tits.2026.3687921" target="_blank" rel="noopener">Dense-Seg</a> 发表于 <strong>IEEE Transactions on Intelligent Transportation Systems</strong>。',
@@ -136,10 +138,10 @@
       research_rl: '机器人学习', research_rl_desc: "面向运动规划的强化学习，以及用于具身导航的视觉—语言—动作模型。",
       publications_heading: '学术论文', publications_intro: "期刊与会议论文；已录用成果和预印本均单独标注。", selected: '精选论文', all_listed: '全部已列论文',
       search_label: '搜索标题、作者或期刊', search_placeholder: '搜索论文、作者或期刊…', topic_all: '全部主题', category_3d: '三维感知', category_vision: '计算机视觉', category_rl: '机器人学习',
-      citations: '总引用', metrics_date: '累计指标 · 查询于 2026 年 10 月 6 日', preprint: '预印本', paper_link: '论文', download_citation: '下载引用', no_results: '没有匹配的论文，请尝试其他关键词或研究主题。', download_all: '下载已列论文引用',
+      citations: '总引用', metrics_date: '累计指标 · 查询于 2026 年 12 月 1 日', preprint: '预印本', paper_link: '论文', download_citation: '下载引用', no_results: '没有匹配的论文，请尝试其他关键词或研究主题。', download_all: '下载已列论文引用',
       illustration_note: '缩略图为研究主题示意，不代表实验结果。', experience_heading: "科研经历与教育背景", postdoc: '博士后研究员', postdoc_org: '清华大学深圳国际研究生院 · 清华大学',
       current: '当前', research_associate: '助理研究员', associate_org: '大湾区大学', concurrent: '与博士后同期', cv_request: '通过邮件获取完整简历', contact_eyebrow: '学术交流', contact_heading: '联系方式',
-      contact_text: '欢迎就相关研究与学术合作联系我。', updated: '更新于 2026 年 11 月', back_top: '返回顶部 ↑'
+      contact_text: '欢迎就相关研究与学术合作联系我。', updated: '更新于 2026 年 12 月', back_top: '返回顶部 ↑'
     }
   };
   const papers = [...document.querySelectorAll('.paper')];
